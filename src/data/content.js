@@ -46,19 +46,10 @@ export const projects = [
     points:['React and TypeScript frontend','Temporary messaging and file-sharing design described in the repository'],
     tech:['React','TypeScript','Tailwind CSS'],github:'https://github.com/HimanshuKumar2k4/SecureChat',demo:''}
 ]
-export const finalProject = {
-  title:'AI Medical Chatbot Using Cloud Computing',badge:'Final-year academic project',
-  intro:'An academic project exploring AI-enabled healthcare information support and cloud computing.',
-  overview:'Explores how a chatbot interface and cloud services can support access to general healthcare information.',
-  problem:'Making healthcare information easier to access through a conversational interface.',
-  objectives:'Explore conversational assistance and cloud-based application design.',
-  architecture:'',chatbot:'',cloud:'',tech:[],screenshots:[],documentation:'',github:'',demo:''
-}
 export const journey = [
-  {title:'Data Analysis & Business Intelligence',items:['Data cleaning and validation','SQL-based analysis','Excel and Power BI training','Dashboard design','KPI reporting','Business insights']},
+  {title:'Data Analysis & Business Intelligence',items:['Data cleaning and validation','SQL-based analysis','Excel and Power BI practice','Dashboard design','KPI reporting','Business insights']},
   {title:'Analytics Portfolio Practice',items:['Retail performance metrics','E-commerce SQL analysis','Customer churn analysis','RFM segmentation','Reproducible tests']}
 ]
-export const training = {course:'Data Analytics & Business Analytics',org:'Anudip Foundation',status:'Training (current status to be confirmed)',note:'Training and coursework, not employment.'}
 export const education = {degree:'B.Tech in Computer Science and Engineering',school:'Dr. APJ Abdul Kalam Technical University, Lucknow',years:'2022 – 2026',details:['Computer Science & Engineering','Core areas: programming, data structures, algorithms and databases']}
 export const certificates = [{title:'C++ Certificate',issuer:'',date:'',summary:'Programming fundamentals, data structures and algorithms (listed in resume).',skills:['C++','Data Structures','Algorithms'],image:'',link:'',verify:''}]
 export const research = {title:'AI-Based Medical Chatbot Using Cloud Computing',abstract:'The paper presents a cloud-enabled conversational healthcare system built around natural language processing and machine learning. It discusses scalable deployment, basic security measures, and evaluation through accuracy, precision, recall and response time. The system is intended for preliminary informational support, not a replacement for clinicians.',area:'Artificial intelligence, NLP, machine learning and cloud computing',authors:'Rinee, Md. Parwez Alam, Ghanshyam Prajapati, Himanshu Kumar, Dr. A.P. Srivastava, Mohd. Shahanawaz',venue:'International Research Journal of Engineering and Technology (IRJET), Vol. 13, Issue 04',date:'April 2026',pdf:'https://www.irjet.net/archives/V13/i4/IRJET-V13I04314.pdf',link:'https://www.irjet.net/volume13-issue4'}

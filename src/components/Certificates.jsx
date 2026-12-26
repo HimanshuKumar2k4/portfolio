@@ -15,12 +15,12 @@ function Cert({ c }) {
       )}
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-lg font-semibold text-white">{c.title}</h3>
-        <p className="mt-1 text-sm text-neutral-500">{c.issuer || 'Issuing organization: add later'}{c.date ? ` • ${c.date}` : ''}</p>
+        <p className="mt-1 text-sm text-neutral-500">{c.issuer}{c.date ? ` • ${c.date}` : ''}</p>
         <p className="mt-3 text-[15px] text-neutral-400">{c.summary}</p>
         <div className="mt-3 flex flex-wrap gap-2">{c.skills.map((s) => <span key={s} className="tag !py-0.5 text-xs">{s}</span>)}</div>
         <div className="mt-auto flex flex-wrap gap-3 pt-5">
           {c.link ? <a href={c.link} {...ext} className="btn btn-primary !px-4 !py-2 text-sm"><ExternalLink size={16} />View certificate</a>
-            : <span className="btn btn-ghost !px-4 !py-2 cursor-not-allowed text-sm opacity-50" aria-disabled="true">Certificate link soon</span>}
+            : <span className="btn btn-ghost !px-4 !py-2 cursor-not-allowed text-sm opacity-50" aria-disabled="true">Credential evidence pending verification</span>}
           {c.verify && <a href={c.verify} {...ext} className="btn btn-ghost !px-4 !py-2 text-sm"><BadgeCheck size={16} />Verify</a>}
         </div>
       </div>
@@ -33,14 +33,6 @@ export default function Certificates() {
     <Section id="certificates" title="Certificates & certifications">
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {certificates.map((c) => <Reveal key={c.title}><Cert c={c} /></Reveal>)}
-        {[0, 1].map((i) => (
-          <Reveal key={i} delay={0.08}>
-            <div className="flex h-full min-h-[260px] flex-col items-center justify-center gap-2 rounded-2xl border border-dashed border-ink-line p-6 text-center text-neutral-500">
-              <Plus size={28} />
-              <p>More certificates will be added here</p>
-            </div>
-          </Reveal>
-        ))}
       </div>
     </Section>
   )

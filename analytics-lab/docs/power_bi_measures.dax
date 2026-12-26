@@ -1,0 +1,12 @@
+// Import data/sales.csv as Sales. Add a Calendar table with a one-to-many active
+// relationship Calendar[Date] -> Sales[order_date]. Convert order_date to Date.
+// The following are separate measures; copy one at a time into Power BI Desktop.
+// Validate all measures against outputs/metrics.json using full-year 2025.
+Net Revenue = CALCULATE(SUMX(Sales, Sales[quantity] * Sales[unit_price] * (1-Sales[discount])), Sales[status] = "Completed")
+Gross Profit = CALCULATE(SUMX(Sales, Sales[quantity] * (Sales[unit_price] * (1-Sales[discount])-Sales[unit_cost])), Sales[status] = "Completed")
+Completed Orders = CALCULATE(DISTINCTCOUNT(Sales[order_id]), Sales[status] = "Completed")
+Gross Margin % = DIVIDE([Gross Profit], [Net Revenue])
+Average Order Value = DIVIDE([Net Revenue], [Completed Orders])
+Refund Rate % = DIVIDE(CALCULATE(DISTINCTCOUNT(Sales[order_id]), Sales[status]="Refunded"), CALCULATE(DISTINCTCOUNT(Sales[order_id]), REMOVEFILTERS(Sales[status])))
+Prior Month Revenue = CALCULATE([Net Revenue], DATEADD('Calendar'[Date], -1, MONTH))
+MoM Revenue % = DIVIDE([Net Revenue]-[Prior Month Revenue], [Prior Month Revenue])

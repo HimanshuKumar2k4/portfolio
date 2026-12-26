@@ -25,7 +25,7 @@ function Photo() {
           src={person.photo}
           alt={`Portrait of ${person.name}`}
           onError={() => setFailed(true)}
-            className="absolute inset-0 h-full w-full rounded-full object-cover object-top"
+          className="absolute inset-0 h-full w-full rounded-full object-cover object-top"
           fetchPriority="high"
         />
       )}
@@ -48,11 +48,11 @@ export default function Hero() {
             Turning data into insights.
           </motion.p>
           <motion.p {...fade(3)} className="mt-2 text-[2.1rem] font-bold leading-[1.1] text-white sm:text-5xl lg:text-[3.2rem]">
-            Building ideas into solutions.
+            Helping businesses make informed decisions.
           </motion.p>
           <motion.p {...fade(4)} className="mt-5 text-lg font-medium text-neutral-300">{person.title}</motion.p>
           <motion.p {...fade(5)} className="mt-3 max-w-xl text-neutral-400">
-            Exploring the world of data, AI, and technology to transform information into meaningful insights and practical solutions.
+            SQL, Python, Excel and business intelligence — exploring data quality, customer behavior and performance reporting.
           </motion.p>
 
           <motion.div {...fade(6)} className="mt-7 flex gap-3">

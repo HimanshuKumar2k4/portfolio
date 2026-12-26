@@ -1,0 +1,4 @@
+ticket_band,customers,churned,churn_rate_pct
+0,498,82,16.47
+1-2,1428,269,18.84
+3+,474,128,27.0

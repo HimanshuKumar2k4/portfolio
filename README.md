@@ -8,8 +8,8 @@ React + Vite + Tailwind CSS + Framer Motion. Static site, no backend.
     npm run build      # outputs to dist/
     npm run preview    # test the production build
 
-## Things to add
-- public/assets/profile.jpg               your photo
+## Profile assets
+- public/assets/profile.png               your photo
 - public/assets/Himanshu_Kumar_Resume.pdf your resume (exact name)
 - src/data/content.js                     final-year project, research paper, certificates, links
 
@@ -26,3 +26,6 @@ React + Vite + Tailwind CSS + Framer Motion. Static site, no backend.
 3. Framework preset: Vite (or None). Build command: npm run build. Output directory: dist.
 4. Environment variables: none needed. Click Save and Deploy.
 5. Updates: every `git push` to main redeploys automatically.
+
+## Data Analyst portfolio
+Four reproducible analytics case studies live in [analytics-lab](analytics-lab/README.md). This folder includes Python analysis, tested SQL, native Excel dashboard, reports and a Power BI rebuild guide. The case-study data is synthetic and the work is AI-assisted. No actual commercial outcomes are claimed. The website serves reports and a resume from public/assets. The research paper PDF and credential details await verification.

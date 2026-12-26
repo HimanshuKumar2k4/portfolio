@@ -1,0 +1,4 @@
+contract,customers,churned,churn_rate_pct
+Annual,746,108,14.48
+Monthly,1215,318,26.17
+Two-year,439,53,12.07

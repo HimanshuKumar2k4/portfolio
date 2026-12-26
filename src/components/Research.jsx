@@ -17,28 +17,22 @@ function Row({ label, children }) {
 
 export default function Research() {
   return (
-    <Section id="research" title="Research & publications">
+    <Section id="research" title="Academic research">
       <Reveal>
         <article className="card p-6 sm:p-8">
           <div className="flex items-start gap-4">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand"><BookOpen size={24} /></div>
             <div>
               <h3 className="font-serif text-xl text-white sm:text-2xl"><Ph v={r.title} hint="Research paper title" /></h3>
-              {!r.title && <p className="mt-1 text-sm text-neutral-500">Research details will be added here.</p>}
+              {!r.venue && <p className="mt-1 text-sm text-neutral-400">Academic research topic; publication status and citation not yet verified.</p>}
             </div>
           </div>
           <dl className="mt-6">
-            <Row label="Abstract"><Ph v={r.abstract} hint="Abstract" /></Row>
-            <Row label="Research area"><Ph v={r.area} hint="Research area" /></Row>
-            <Row label="Authors"><Ph v={r.authors} hint="Authors" /></Row>
-            <Row label="Published in"><Ph v={r.venue} hint="Publication, conference or journal" /></Row>
-            <Row label="Publication date"><Ph v={r.date} hint="Publication date" /></Row>
+            {[["Abstract",r.abstract],["Research area",r.area],["Authors",r.authors],["Published in",r.venue],["Publication date",r.date]].filter(([,value])=>value).map(([label,value])=><Row key={label} label={label}>{value}</Row>)}
           </dl>
           <div className="mt-6 flex flex-wrap gap-3">
-            {r.pdf ? <a href={r.pdf} {...ext} className="btn btn-primary !px-4 !py-2 text-sm"><FileText size={16} />Paper PDF</a>
-              : <span className="btn btn-ghost !px-4 !py-2 cursor-not-allowed text-sm opacity-50" aria-disabled="true"><FileText size={16} />Paper PDF soon</span>}
-            {r.link ? <a href={r.link} {...ext} className="btn btn-ghost !px-4 !py-2 text-sm"><ExternalLink size={16} />DOI / publication link</a>
-              : <span className="btn btn-ghost !px-4 !py-2 cursor-not-allowed text-sm opacity-50" aria-disabled="true"><ExternalLink size={16} />DOI link soon</span>}
+            {r.pdf && <a href={r.pdf} {...ext} className="btn btn-primary">Paper PDF</a>}
+            {r.link && <a href={r.link} {...ext} className="btn btn-ghost">Publication link</a>}
           </div>
         </article>
       </Reveal>

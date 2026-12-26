@@ -23,7 +23,7 @@ python tests.py
 # Optional: regenerate independent preview (requires matplotlib)
 python build_preview.py
 # Optional: validate native report definitions
-npx @microsoft/powerbi-report-authoring-cli validate SalesPerformance.Report --format text --offline
+npx @microsoft/powerbi-report-authoring-cli validate SalesPerformance.Report --format text --no-schema
 ```
 
 Data is in `data/`; SQL in `validation.sql`; measure definitions in `measures.dax`; the model and report folders contain editable project sources. See [Power BI projects](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview) and [PBIR report formats](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-report).

@@ -53,7 +53,10 @@ export const journey = [
   {title:'Data Analysis & Business Intelligence',items:['Data cleaning and validation','SQL-based analysis','Excel, DAX and Power Query practice','Dashboard design','KPI reporting','Business insights']},
   {title:'Analytics Portfolio Practice',items:['Power BI sales and budget analysis','Retail performance metrics','E-commerce SQL analysis','Customer churn analysis','RFM segmentation','Reproducible tests']}
 ]
-export const education = {degree:'B.Tech in Computer Science and Engineering',school:'Dr. APJ Abdul Kalam Technical University, Lucknow',years:'2022 – 2026',details:['Computer Science & Engineering','Core areas: programming, data structures, algorithms and databases']}
+export const education = [
+  {degree:'B.Tech in Computer Science and Engineering',school:'Dr. APJ Abdul Kalam Technical University, Lucknow',years:'2022 – 2026',details:['Computer Science & Engineering','Core areas: programming, data structures, algorithms and databases']},
+  {degree:'Senior Secondary (Class XII) – Science (PCM)',school:'DAV Public School, Robertsganj, Sonbhadra, Uttar Pradesh',years:'2021',percentage:'92.2%',details:['Central Board of Secondary Education (CBSE)','Aggregate: 461/500 marks','Mathematics: 95/100 • Physics: 95/100 • Chemistry: 96/100']}
+]
 export const certificates = [
   {title:'Programming using C++',issuer:'Infosys Springboard',date:'Dec 12, 2023',summary:'Course completion covering C++ programming, object-oriented concepts, data structures and problem-solving.',skills:['C++','Data Structures','OOP'],image:'/assets/certificates/infosys-cpp.jpg',link:'https://www.linkedin.com/feed/update/urn:li:activity:7479442533312372736/',verify:''},
   {title:'Certificate of Achievement',issuer:'HRIT University',date:'Apr 4, 2026',summary:'Presented “AI Powered Medical Chatbot” at the National Conference (NGAISL-2026) on Next Gen Artificial Intelligence: From Smart Learning to Smart Living.',skills:['Research','Artificial Intelligence'],image:'/assets/certificates/hrit-achievement.jpg',link:'https://www.linkedin.com/feed/update/urn:li:activity:7479447776360230913/',verify:''},

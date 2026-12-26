@@ -1,0 +1,7 @@
+let
+    Raw = Binary.Decompress(Binary.FromText("H4sIAAAAAAACA23Xy2oUQRSA4b1PkQdooc/91N6NCCLBFwgaghsDIS58e6uHXKbaP5PF8MOZ6m+g4Mynu+f77fb+4dfj75sv93+3b0+PP//8eL68/3739HD/fPP56+0H3dU/7jL/t+Nlo/d9jbq55Dna5uZr1Jnd7RzneMo5zvEaa7RjvPscdYs9z9G20NPpPsfD7BzneMg5zvF8P13JrmRXsivZlexKdiW7kl3JrmRXsivZjexGdiO7kd3IbmQ3shvZjexGdiO7kd3J7mR3sjvZnexOdie7k93J7mR3sjvZg+xB9iB7kD3IHmQPsgfZg+xB9iB7kD3JnmRPsifZk+xJ9iR7kj3JnmRPsifZi+xF9iJ7kb3IXmQvshfZi+xF9iJ7kb3J3mRvsjfZm+xN9iZ7k73J3mRvsjfZB9kH2QfZB9kH2QfZB9kH2QfZB9kH2QfYZX+1e1jpGufDl6uvcT788MrreNhjj13XOE/XCF/jPN1zX8YPe0SarnGOV7avcY6PsmX8sOdeqWvULbXF12hbeufruJBdyC5kF7IL2YXsQnYhu5BdyC5kF7Ir2ZXsSnYlu5Jdya5kV7Ir2ZXsSnb9zx5X+7xb9b7GaZ/Hn+JxYcuXeLnvXXaKx4UtOcXjws4rdx0vdss+xePCZp6iHV/IevrlvnfaKU77nnKK067xdrqSXcmuZFeyK9mV7Ep2JbuSXcmuZFeyG9mN7EZ2I7uR3chuZDeyG9mN7EZ2I7uT3cnuZHeyO9md7E52J7uT3cnuZHeyB9mD7EH2IHuQPcgeZA+yB9mD7EH2IHuSPcmeZE+yJ9mT7En2JHuSPcmeZE+yF9mL7EX2InuRvcheZC+yF9mL7EX2InuTvcneZG+yN9mb7E32JnuTvcneZG+yD7IPsg+yD7IPsg+yD7IPsg+yD7IPsg+wX+3zY+xjjcdiJq9b0Ps+H/6y7MX1Pj//dI3HYtbrZx72+fsk6zoe9hQZscb58ObrZx72jLfv82qfz7Ze4xyfoFijbSUW9hKF7EJ2IbuQXcguZBeyC9mF7EJ2IbuQXcmuZFeyK9mV7Ep2JbuSXcmuZFey62r/By5wBwfHFwAA", BinaryEncoding.Base64), Compression.GZip),
+    CSV = Csv.Document(Raw, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(CSV, [PromoteAllScalars=true]),
+    Typed = Table.TransformColumnTypes(Headers, {{"Date", type date}, {"Region Key", Int64.Type}, {"Product Key", Int64.Type}, {"Target INR", Int64.Type}}, "en-US")
+in
+    Typed

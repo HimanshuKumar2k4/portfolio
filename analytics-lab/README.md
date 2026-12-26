@@ -1,10 +1,11 @@
 # Data Analyst Portfolio Lab
 
-Four reproducible analytics case studies prepared with AI assistance for Himanshu Kumar's portfolio. All data is generated from fixed random seeds. There are no employers, customers or actual commercial results represented here.
+Five reproducible analytics case studies prepared with AI assistance for Himanshu Kumar's portfolio. All data is generated from fixed random seeds. There are no employers, customers or actual commercial results represented here.
 
 ## Case studies
 | Case | Business question | Deliverables |
 |---|---|---|
+| Sales & target performance | How does revenue compare to budget across regions and categories? | [Editable Power BI project (PBIP/PBIR)](power-bi-sales-performance/README.md), DAX, Power Query, star schema, SQL reconciliation, HTML preview |
 | Retail sales | Which regions and categories drive revenue and gross profit? | Interactive HTML dashboard, native Excel dashboard, chart, tables, Power BI rebuild kit |
 | E-commerce SQL | How do monthly revenue, category rank, repeat purchases and AOV vary? | Five SQL queries; CTEs, LAG, DENSE_RANK, GROUP BY, DISTINCTCOUNT equivalents |
 | Churn | What characteristics are associated with cancellation? | EDA by contract and support tickets, holdout logistic regression, metrics |
@@ -29,11 +30,11 @@ Churn: unique customer_id; tenure_months, support_tickets, contract, monthly_cha
 
 Segmentation: recency (days before 2026-01-01), frequency (distinct completed orders), monetary (completed revenue in INR); log1p transform, StandardScaler, K-means k=2–6 evaluated with silhouette score. Cluster numbering is arbitrary, conclusions are hypotheses.
 
-SQL: queries executed in SQLite; see sql/analysis.sql. MySQL 8 syntax for date operations should be adapted before using it in MySQL. DAX guide is a Power BI handoff, not a tested PBIX.
+SQL: queries executed in SQLite; see sql/analysis.sql. MySQL 8 syntax for date operations should be adapted before using it in MySQL. The retail DAX guide is a handoff. The separate Sales & Target Performance project contains native PBIP/PBIR report and model sources, validated structurally but not yet executed in Power BI Desktop.
 
 ## Review checklist
 - Read the business definitions and inspect datasets.
 - Re-run tests and check reports; know why distinct order IDs are required.
 - Be able to explain CTEs, LAG, DENSE_RANK, train/test split, ROC-AUC and silhouette score.
-- Rebuild Power BI in Desktop and validate numbers before claiming Power BI project completion.
+- Open the native Power BI project in Desktop and validate refresh, visuals and DAX results before claiming Desktop execution.
 - Report these as AI-assisted portfolio demonstrations, not paid employment or client outcomes.

@@ -19,7 +19,7 @@ function ProjectCard({ p }) {
       <div className="mt-5 flex flex-wrap gap-2">{p.tech.map((t) => <span key={t} className="tag">{t}</span>)}</div>
       <div className="mt-auto flex flex-wrap gap-3 pt-6">
         {p.github && <a href={p.github} {...ext} className="btn btn-ghost !px-4 !py-2 text-sm"><GithubIcon className="h-4 w-4" />GitHub</a>}
-        {p.download && <a href={p.download} download className="btn btn-ghost !px-4 !py-2 text-sm"><FileText size={16} />Excel dashboard</a>}
+        {p.download && <a href={p.download} download className="btn btn-ghost !px-4 !py-2 text-sm"><FileText size={16} />{p.downloadLabel || 'Excel dashboard'}</a>}
         {p.demo && <a href={p.demo} {...ext} className="btn btn-primary !px-4 !py-2 text-sm"><ExternalLink size={16} />View report</a>}
       </div>
     </div>

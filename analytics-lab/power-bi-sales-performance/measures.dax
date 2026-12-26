@@ -1,0 +1,21 @@
+Revenue = SUM(Sales[Revenue INR])
+
+Gross Profit = [Revenue] - SUM(Sales[Cost INR])
+
+Gross Margin % = DIVIDE([Gross Profit], [Revenue])
+
+Orders = DISTINCTCOUNT(Sales[Order ID])
+
+Average Order Value = DIVIDE([Revenue], [Orders])
+
+Target = SUM(Budget[Target INR])
+
+Target Variance = [Revenue] - [Target]
+
+Target Attainment % = DIVIDE([Revenue], [Target])
+
+Revenue Last Year = CALCULATE([Revenue], SAMEPERIODLASTYEAR('Calendar'[Date]))
+
+Revenue YoY % = DIVIDE([Revenue] - [Revenue Last Year], [Revenue Last Year])
+
+Revenue YTD = TOTALYTD([Revenue], 'Calendar'[Date])

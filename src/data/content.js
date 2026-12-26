@@ -10,7 +10,7 @@ export const nav = [
   {id:'projects',label:'Projects'},{id:'journey',label:'Learning'},{id:'education',label:'Education'},
   {id:'certificates',label:'Certificates'},{id:'research',label:'Research'},{id:'contact',label:'Contact'}
 ]
-export const heroFacts = [{value:'4',label:'Analytics case studies'},{value:'2026',label:'B.Tech graduate'},{value:'8',label:'Project tests passed'}]
+export const heroFacts = [{value:'5',label:'Analytics case studies'},{value:'2026',label:'B.Tech graduate'},{value:'15',label:'Project tests passed'}]
 export const about = [
   "I'm a Computer Science graduate interested in transforming raw data into business insights through SQL, Python, visualization and reporting.",
   "My focus is exploratory analysis, KPI reporting, customer analytics and business intelligence. My portfolio includes reproducible case studies using synthetic datasets and documented analysis methods.",
@@ -18,15 +18,18 @@ export const about = [
 ]
 export const interests = ['Data Analytics','Business Intelligence','SQL Analysis','KPI Reporting','Data Visualization','Customer Analytics','Business Analytics','Statistical Analysis']
 export const skills = [
-  {group:'SQL & Databases',icon:'db',items:['SQL','MySQL','Joins','Aggregations','CTEs','Window Functions']},
+  {group:'SQL & Databases',icon:'db',items:['SQL','MySQL','Joins','Aggregations','CTEs','Window Functions','Subqueries','Views']},
   {group:'Data Analysis',icon:'chart',items:['Data Cleaning','Exploratory Data Analysis (EDA)','Statistical Analysis','Data Validation','KPI Reporting']},
-  {group:'Visualization & BI',icon:'bar',items:['Power BI','Microsoft Excel','Tableau','Matplotlib','Seaborn']},
+  {group:'Visualization & BI',icon:'bar',items:['Power BI','DAX','Power Query (M)','Data Modeling','Star Schema','Microsoft Excel','SUMIFS','Tableau','Matplotlib','Seaborn']},
   {group:'Python & Libraries',icon:'code',items:['Python','Pandas','NumPy','Scikit-learn']},
   {group:'Customer Analytics',icon:'brain',items:['Customer Segmentation','RFM Analysis','Churn Analysis','K-Means','Model Evaluation']},
   {group:'Tools',icon:'tool',items:['Git','GitHub','VS Code','Jupyter Notebook']}
 ]
 const base='/assets/case-studies/'
 export const projects = [
+  {title:'Sales & Target Performance | Power BI',summary:'Editable native Power BI project exploring sales, profit and budget attainment across 1,440 synthetic orders and 288 monthly targets.',
+    points:['11 DAX measures, Power Query transformations and six star-schema relationships','11 visuals, including KPI cards, comparison charts and year, region and category slicers','SQL views and subqueries reconcile targets and actuals; seven tests passed. PBIR validated; Desktop execution pending.'],
+    tech:['Power BI','DAX','Power Query','Star Schema','SQL'],github:'https://github.com/HimanshuKumar2k4/portfolio/tree/main/analytics-lab/power-bi-sales-performance',download:base+'SalesPerformance_PowerBI_Project.zip',downloadLabel:'Power BI project (.zip)',demo:base+'power-bi-sales-performance.html',image:base+'power-bi-sales-performance.png'},
   {title:'Retail Sales & Business Performance',summary:'A reproducible analysis of 3,000 synthetic retail orders. Explore net revenue, gross profit, margin, AOV and refunds.',
     points:['Cleaned order-line data and reconciled distinct order counts','Built interactive HTML and formula-driven Excel dashboards with region filters','Prepared Power BI data model and DAX rebuild guide (not executed in Power BI Desktop)'],
     tech:['Python','Pandas','Excel','Business Intelligence','KPI Reporting','DAX'],github:'https://github.com/HimanshuKumar2k4/portfolio/tree/main/analytics-lab',download:base+'Retail_Sales_Excel_Dashboard.xlsx',demo:base+'retail.html',image:base+'retail_trend.png'},
@@ -47,8 +50,8 @@ export const projects = [
     tech:['React','TypeScript','Tailwind CSS'],github:'https://github.com/HimanshuKumar2k4/SecureChat',demo:''}
 ]
 export const journey = [
-  {title:'Data Analysis & Business Intelligence',items:['Data cleaning and validation','SQL-based analysis','Excel and Power BI practice','Dashboard design','KPI reporting','Business insights']},
-  {title:'Analytics Portfolio Practice',items:['Retail performance metrics','E-commerce SQL analysis','Customer churn analysis','RFM segmentation','Reproducible tests']}
+  {title:'Data Analysis & Business Intelligence',items:['Data cleaning and validation','SQL-based analysis','Excel, DAX and Power Query practice','Dashboard design','KPI reporting','Business insights']},
+  {title:'Analytics Portfolio Practice',items:['Power BI sales and budget analysis','Retail performance metrics','E-commerce SQL analysis','Customer churn analysis','RFM segmentation','Reproducible tests']}
 ]
 export const education = {degree:'B.Tech in Computer Science and Engineering',school:'Dr. APJ Abdul Kalam Technical University, Lucknow',years:'2022 – 2026',details:['Computer Science & Engineering','Core areas: programming, data structures, algorithms and databases']}
 export const certificates = [
